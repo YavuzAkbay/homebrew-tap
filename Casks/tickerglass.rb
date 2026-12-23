@@ -1,6 +1,6 @@
 cask "tickerglass" do
-  version "0.5.1"
-  sha256 "a1e74c5116d875287464f5b29d3d58c4d4e23c3a25efce3731210378ad6d14d2"
+  version "0.6.0"
+  sha256 "904d805cac9e66a78ec9a822a4e181a5b79f0dcc1a0af7b74c339cd90e829a0e"
 
   url "https://github.com/YavuzAkbay/TickerGlass/releases/download/v#{version}/TickerGlass_#{version}_aarch64.dmg"
   name "TickerGlass"
